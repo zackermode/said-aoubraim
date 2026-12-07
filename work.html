@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.lang = localStorage.getItem("lang") === "en" ? "en" : "fr";</script>
+  <title>Photographies — Said Aoubraim</title>
+  <meta name="description" content="Les photographies de Said Aoubraim : surimpressions, Le Sud insolite, Les enfants d'en haut, le Tibet, les murs d'Agadir et l'Atlantique." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="work" data-title-en="Work — Said Aoubraim" data-desc-en="Photographs by Said Aoubraim: surimpressions, Le Sud insolite, Les enfants d'en haut, Tibet, Agadir's walls and the Atlantic.">
+
+  <main>
+    <div class="page-head">
+      <h1 class="page-title"><span lang="fr">Photographies</span><span lang="en">Work</span></h1>
+      <div class="page-aside"><p><span lang="fr">Des photographies de toutes les séries.</span><span lang="en">Photographs from every series.</span><br /><span class="grey"><span lang="fr">Cliquez sur une image pour l'agrandir.</span><span lang="en">Click any picture to see it large.</span></span></p></div>
+    </div>
+    <div class="pills" id="filters" role="tablist" aria-label="Filtrer par série" data-en-aria-label="Filter by series"></div>
+    <div class="series-note" id="seriesNote"></div>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/data.fr.js"></script>
+  <script src="js/order.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

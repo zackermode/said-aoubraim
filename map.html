@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.lang = localStorage.getItem("lang") === "en" ? "en" : "fr";</script>
+  <title>Carte — Said Aoubraim</title>
+  <meta name="description" content="Le parcours de Said Aoubraim, de l'Anti-Atlas à Paris, Doha et au Tibet, et la carte des lieux qu'il a photographiés." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="map" data-title-en="Map — Said Aoubraim" data-desc-en="Said Aoubraim's journey, from the Anti-Atlas to Paris, Doha and Tibet, and a map of the places he photographed.">
+
+  <main>
+    <div class="page-head">
+      <h1 class="page-title"><span lang="fr">Carte</span><span lang="en">Map</span></h1>
+      <div class="page-aside"><p><span lang="fr">Une vie sur la route.</span><span lang="en">A life on the road.</span><br /><span class="grey"><span lang="fr">De l'Anti-Atlas à Paris, Doha et au Tibet.</span><span lang="en">From the Anti-Atlas to Paris, Doha and Tibet.</span></span></p></div>
+    </div>
+    <section class="journey" id="journey" aria-label="Son parcours" data-en-aria-label="His journey"></section>
+    <section class="wmap" id="wmap" aria-label="Carte des lieux qu'il a photographiés" data-en-aria-label="Map of the places he photographed"></section>
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+    <script src="js/routes.js"></script>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/data.fr.js"></script>
+  <script src="js/order.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

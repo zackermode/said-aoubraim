@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.lang = localStorage.getItem("lang") === "en" ? "en" : "fr";</script>
+  <title>Contact — Said Aoubraim</title>
+  <meta name="description" content="Contacter Said Aoubraim, photographe à Agadir : commandes, collaborations, expositions, ateliers, livres et visites de l'atelier." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact" data-title-en="Contact — Said Aoubraim" data-desc-en="Contact Said Aoubraim, photographer in Agadir: commissions, collaborations, exhibitions, workshops, books and visits to the atelier.">
+
+  <main class="sw ct">
+    <header class="sw-head">
+      <p class="bio-head__label"><span lang="fr">Said répond lui-même</span><span lang="en">Said answers himself</span></p>
+      <h1 class="sw-title">Contact</h1>
+    </header>
+
+    <div class="ct-ways">
+      <div>
+        <p class="grey"><span lang="fr">Écrire</span><span lang="en">Write</span></p>
+        <a class="ct-ways__main" href="mailto:aoubraimsaid@gmail.com">aoubraimsaid@gmail.com</a>
+        <a class="grey" href="mailto:aoubraim@yahoo.fr">aoubraim@yahoo.fr</a>
+      </div>
+      <div>
+        <p class="grey"><span lang="fr">Appeler</span><span lang="en">Call</span></p>
+        <a class="ct-ways__main" href="tel:+212661795566">+212 6 61 79 55 66</a>
+        <a class="grey" href="https://wa.me/212661795566" target="_blank" rel="noopener"><span lang="fr">Écrire sur WhatsApp ↗</span><span lang="en">Message on WhatsApp ↗</span></a>
+      </div>
+      <div>
+        <p class="grey"><span lang="fr">Venir</span><span lang="en">Visit</span></p>
+        <a class="ct-ways__main" href="https://www.google.com/maps/search/?api=1&amp;query=342+Boulevard+Moulay+Ismail+Agadir" target="_blank" rel="noopener">342, Bd Moulay Ismail, Ennahda, Agadir</a>
+        <a class="grey" href="gallery.html#book"><span lang="fr">Réserver une visite de l'atelier →</span><span lang="en">Book a visit to the atelier →</span></a>
+      </div>
+    </div>
+
+    <section class="bio-sec" aria-labelledby="ct-work">
+      <div class="bio-sec__head"><span>01</span><h2 id="ct-work"><span lang="fr">Travailler avec Said</span><span lang="en">Work with Said</span></h2><span class="grey"><span lang="fr">Faire appel à lui, ou créer quelque chose ensemble</span><span lang="en">Hire him, or make something together</span></span></div>
+      <ul class="ct-work" id="ctWork"></ul>
+    </section>
+
+    <section class="bio-sec" aria-labelledby="ct-send">
+      <div class="bio-sec__head"><span>02</span><h2 id="ct-send"><span lang="fr">Envoyer un message</span><span lang="en">Send a message</span></h2></div>
+      <div class="ct-send">
+        <p class="grey ct-send__note"><span lang="fr">Dites-lui ce que vous avez en tête : le sujet, le lieu, les dates. Votre message s'ouvre dans votre messagerie, prêt à être envoyé.</span><span lang="en">Tell him what you have in mind: the subject, the place, the dates. Your message opens in your email app, ready to send.</span></p>
+        <form class="form ct-form" id="write" novalidate>
+          <div class="form__row">
+            <label><span lang="fr">Votre nom</span><span lang="en">Your name</span><input type="text" name="name" autocomplete="name" required /></label>
+            <label><span lang="fr">Sujet</span><span lang="en">About</span><select name="subject" id="ctSubject"></select></label>
+          </div>
+          <label><span lang="fr">Message</span><span lang="en">Message</span><textarea name="message" rows="6" required></textarea></label>
+          <button class="btn btn--full" type="submit"><span lang="fr">Ouvrir dans ma messagerie</span><span lang="en">Open in my email app</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/data.fr.js"></script>
+  <script src="js/order.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
