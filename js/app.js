@@ -443,11 +443,11 @@
 
   /* ================= HOME ================= */
   if (page === "home") {
-    /* hero: six photographs, each filling the screen, framed around its subject (FOCUS, "x% y%").
+    /* hero: ten photographs in black and white (kids between the others), each filling the screen, framed around its subject (FOCUS, "x% y%").
        They change on their own every few seconds, and scrolling moves through them too: the section
        is held for one short step per photo, then the page carries on. Click opens the whole photo. */
-    const picks = ["23", "11", "02", "enf1", "sud7", "19"];
-    const FOCUS = { "23": "50% 38%", "11": "47% 55%", "02": "40% 55%", enf1: "27% 42%", sud7: "72% 62%", "19": "54% 38%" };
+    const picks = ["33", "enf4", "01", "17", "enf6", "11", "18", "enf5", "sud7", "tib5"];
+    const FOCUS = { "33": "50% 45%", enf4: "68% 50%", "01": "55% 58%", "17": "50% 42%", enf6: "50% 50%", "11": "47% 55%", "18": "50% 55%", enf5: "25% 45%", sud7: "72% 62%", tib5: "58% 40%" };
     const n = picks.length, AUTO = 6000;
     const heroTrack = $("#heroTrack"), hero = $("#hero"), slidesEl = $("#heroSlides");
     heroTrack.style.setProperty("--n", n);

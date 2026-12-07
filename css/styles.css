@@ -95,7 +95,7 @@ main { animation: pageIn 0.6s var(--ease) both; }
 .hero__slide { opacity: 0; transition: opacity 1.4s var(--ease); }
 .hero__slide.is-on { opacity: 1; }
 /* each photo simply fills the frame (cropped around its subject); no zoom, no grain, no filters */
-.hero__slide img { width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, center); }
+.hero__slide img { width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, center); filter: grayscale(1); }
 .hero__shade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,0.42), rgba(0,0,0,0) 20%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.62)); }
 .hero__foot { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: flex; justify-content: space-between; align-items: end; gap: 24px; padding: var(--pad); pointer-events: none; }
 .hero__foot > * { pointer-events: auto; }
